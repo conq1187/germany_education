@@ -1,0 +1,3379 @@
+[
+  {
+    "front": "der kaputte Laptop gehört dir",
+    "back": "الحاسب الآلي المكسور لك"
+  },
+  {
+    "front": "die Bettdecke",
+    "back": "البطانية"
+  },
+  {
+    "front": "noch ein",
+    "back": "آخر"
+  },
+  {
+    "front": "das Kissen",
+    "back": "الوسادة"
+  },
+  {
+    "front": "welche Stiefel sind meine?",
+    "back": "أي الأحذية الطويلة لي؟"
+  },
+  {
+    "front": "wem gehört ... ?",
+    "back": "لمن ..؟"
+  },
+  {
+    "front": "das Videospiel",
+    "back": "لعبة فيديو"
+  },
+  {
+    "front": "das Lilane gehört mir",
+    "back": "البنفسجي لك"
+  },
+  {
+    "front": "wem gehört dieses Kissen?",
+    "back": "لمن هذه الوسادة؟"
+  },
+  {
+    "front": "wer nicht wagt der nicht gewinnt",
+    "back": "لا مكسب دون مغامرة"
+  },
+  {
+    "front": "die Erfahrung",
+    "back": "الخبرة (معرفة)"
+  },
+  {
+    "front": "wagen",
+    "back": "أن تغامر"
+  },
+  {
+    "front": "Übung macht den Meister",
+    "back": "التكرار يؤدي إلى الكمال"
+  },
+  {
+    "front": "aus Erfahrung wird man klug",
+    "back": "الخبرة هي أفضل معلم"
+  },
+  {
+    "front": "der Meister; die Meisterin",
+    "back": "السيد"
+  },
+  {
+    "front": "der Gedanke",
+    "back": "الفكرة"
+  },
+  {
+    "front": "zwei Dumme ein Gedanke",
+    "back": "العقول العظيمة تفكر بنفس الطريقة"
+  },
+  {
+    "front": "die Übung",
+    "back": "الممارسة؛ التدريب"
+  },
+  {
+    "front": "von nichts kommt nichts",
+    "back": "لا مكسب دون جهد"
+  },
+  {
+    "front": "das Glück ist mit den Dummen",
+    "back": "الحظ يفضل الأغبياء"
+  },
+  {
+    "front": "dazu gehören immer zwei",
+    "back": "يحتاج الأمر إلى شخصين"
+  },
+  {
+    "front": "weniger ist mehr",
+    "back": "البساطة أفضل"
+  },
+  {
+    "front": "sie ist mir immer zwei Schritte voraus",
+    "back": "إنها تسبقني بخطوتين دائمًا"
+  },
+  {
+    "front": "für das große Ganze",
+    "back": "للصالح العام"
+  },
+  {
+    "front": "er ist der Konkurrenz voraus",
+    "back": "إنه متقدم"
+  },
+  {
+    "front": "das ist unter deinem Niveau",
+    "back": "هذا لا يليق بك"
+  },
+  {
+    "front": "so gut ich kann",
+    "back": "على قدر استطاعتي"
+  },
+  {
+    "front": "die Konkurrenz",
+    "back": "المنافسة"
+  },
+  {
+    "front": "das Niveau",
+    "back": "الجودة؛ المستوى"
+  },
+  {
+    "front": "um jeden Preis",
+    "back": "بأي ثمن"
+  },
+  {
+    "front": "kannst du mir folgen?",
+    "back": "هل أنت منتبه؟"
+  },
+  {
+    "front": "das ist eine Geschmacksfrage",
+    "back": "إنها مسألة ذوق"
+  },
+  {
+    "front": "das ist Ansichtssache",
+    "back": "إنها مسألة رأي"
+  },
+  {
+    "front": "der Geschmack",
+    "back": "الذوق"
+  },
+  {
+    "front": "verstanden",
+    "back": "فهمتك؛ مفهوم"
+  },
+  {
+    "front": "ich nehme es an",
+    "back": "افترض ذلك"
+  },
+  {
+    "front": "raue Zeiten",
+    "back": "أوقات قاسية"
+  },
+  {
+    "front": "wir leben in rauen Zeiten",
+    "back": "هذه أوقات قاسية"
+  },
+  {
+    "front": "das ist sein Geld wert",
+    "back": "هذا يستحق المال المدفوع"
+  },
+  {
+    "front": "das war auch meine erste Wahl",
+    "back": "كان هذا اختياري الأعلى أيضًا"
+  },
+  {
+    "front": "die Entscheidung",
+    "back": "القرار"
+  },
+  {
+    "front": "die Kette gehört nicht meiner Großmutter",
+    "back": "تلك القلادة ليست لجدتي"
+  },
+  {
+    "front": "sind das ihre Ohrringe?",
+    "back": "هل هذه الأقراط لها؟"
+  },
+  {
+    "front": "das war eine weise Entscheidung",
+    "back": "كان هذا اختيارًا حكيمًا"
+  },
+  {
+    "front": "ich glaube, dass das Armband meiner Mutter gehört",
+    "back": "اعتقد إن هذا سوار لأمي"
+  },
+  {
+    "front": "das Armband",
+    "back": "السوار"
+  },
+  {
+    "front": "die erste Wahl",
+    "back": "الاختيار الأعلى"
+  },
+  {
+    "front": "gehört der Stift dir?",
+    "back": "هل هذا القلم الجاف لك؟"
+  },
+  {
+    "front": "weise",
+    "back": "حكيم"
+  },
+  {
+    "front": "die Kette",
+    "back": "القلادة؛ السلسلة"
+  },
+  {
+    "front": "sind das meine Unterhosen?",
+    "back": "هل هذه ملابسي الداخلية؟"
+  },
+  {
+    "front": "der Ohrring",
+    "back": "القرط"
+  },
+  {
+    "front": "das ist mein Stift",
+    "back": "هذا قلمي الجاف"
+  },
+  {
+    "front": "das sind",
+    "back": "هؤلاء يكونون؛ أولئك يكونون"
+  },
+  {
+    "front": "der Laptop",
+    "back": "الحاسب الآلي المحمول"
+  },
+  {
+    "front": "der Notizblock",
+    "back": "المفكرة"
+  },
+  {
+    "front": "unterstützen",
+    "back": "أن تدعم"
+  },
+  {
+    "front": "wenn sie dieses Match gewinnen, gewinnen sie die Liga",
+    "back": "إذا فازوا بهذه المباراة، سوف يفوزون بالدوري"
+  },
+  {
+    "front": "welches Team unterstützt du?",
+    "back": "إي الفرق تدعم؟"
+  },
+  {
+    "front": "ich möchte ein Mitglied im Fanclub werden",
+    "back": "أريد أن أكون عضو في نادي المعجبين"
+  },
+  {
+    "front": "die Saison fängt immer im August an",
+    "back": "يبدأ الموسم دائمًا في أغسطس"
+  },
+  {
+    "front": "der Bleistift",
+    "back": "قلم رصاص"
+  },
+  {
+    "front": "der Stift",
+    "back": "قلم جاف"
+  },
+  {
+    "front": "unentschieden spielen",
+    "back": "أن تتعادل"
+  },
+  {
+    "front": "die Meisterschaft",
+    "back": "بطولة"
+  },
+  {
+    "front": "die Liga",
+    "back": "دوري"
+  },
+  {
+    "front": "die Saison",
+    "back": "فصل؛ موسم"
+  },
+  {
+    "front": "das Mitglied",
+    "back": "عضو"
+  },
+  {
+    "front": "das Turnier",
+    "back": "بطولة"
+  },
+  {
+    "front": "ich bin sicher, dass alles gut wird",
+    "back": "أنا متأكد من أن كل شيء سيكون بخير"
+  },
+  {
+    "front": "der Sportverein",
+    "back": "نادي رياضي"
+  },
+  {
+    "front": "verzeih mir",
+    "back": "سامحني"
+  },
+  {
+    "front": "der Fanclub",
+    "back": "نادي المعجبين"
+  },
+  {
+    "front": "ich glaube, dass ich seine Gefühle verletzt habe",
+    "back": "اعتقد أني جرحت مشاعره"
+  },
+  {
+    "front": "sie hat dich nicht absichtlich verletzt",
+    "back": "لم تتعمد جرحك"
+  },
+  {
+    "front": "er hat es nicht absichtlich gemacht",
+    "back": "لم يفعل ذلك عن عمد"
+  },
+  {
+    "front": "du hast ihm weh getan",
+    "back": "لقد جرحته"
+  },
+  {
+    "front": "sie hat offensichtlich einen Fehler gemacht",
+    "back": "من الواضح إنها ارتكبت غلطة"
+  },
+  {
+    "front": "offensichtlich",
+    "back": "من الواضح"
+  },
+  {
+    "front": "die Fassung",
+    "back": "رباطة الجأش؛ المقبس؛ التركيب"
+  },
+  {
+    "front": "aus der Fassung bringen",
+    "back": "أن تزعج"
+  },
+  {
+    "front": "ich habe einen Fehler gemacht",
+    "back": "لقد ارتكبت غلطة"
+  },
+  {
+    "front": "Angst machen",
+    "back": "أن تخيف"
+  },
+  {
+    "front": "... absichtlich machen",
+    "back": "أن تفعل .. عن عمد"
+  },
+  {
+    "front": "verletzen",
+    "back": "أن تجرح (أن تؤلم)"
+  },
+  {
+    "front": "schreien",
+    "back": "أن تضرخ"
+  },
+  {
+    "front": "der Fehler",
+    "back": "الغلطة"
+  },
+  {
+    "front": "enttäuschend",
+    "back": "مثبط"
+  },
+  {
+    "front": "klettern",
+    "back": "أن تتسلق"
+  },
+  {
+    "front": "verzeihen",
+    "back": "أن تسامح"
+  },
+  {
+    "front": "furchtbar",
+    "back": "مريع"
+  },
+  {
+    "front": "streiten",
+    "back": "أن تجادل"
+  },
+  {
+    "front": "herum",
+    "back": "حول؛ حوالي"
+  },
+  {
+    "front": "der Löffel",
+    "back": "الملعقة"
+  },
+  {
+    "front": "neun",
+    "back": "تسعة؛ ٩"
+  },
+  {
+    "front": "eins",
+    "back": "واحد؛ ١"
+  },
+  {
+    "front": "für mich",
+    "back": "لي"
+  },
+  {
+    "front": "bereit",
+    "back": "مستعد؛ جاهز"
+  },
+  {
+    "front": "das Messer",
+    "back": "السكين"
+  },
+  {
+    "front": "ich finde das cool",
+    "back": "اعتقد أن ذلك رائع"
+  },
+  {
+    "front": "ihr seid",
+    "back": "أنتم تكونون"
+  },
+  {
+    "front": "das Glas",
+    "back": "الكوب"
+  },
+  {
+    "front": "ich kann",
+    "back": "أنا استطيع"
+  },
+  {
+    "front": "woher kommst du?",
+    "back": "من أين أنت؟"
+  },
+  {
+    "front": "wir sind",
+    "back": "نحن نكون"
+  },
+  {
+    "front": "wir können",
+    "back": "نحن نستطيع"
+  },
+  {
+    "front": "die Stäbchen",
+    "back": "العيدان"
+  },
+  {
+    "front": "der Teller",
+    "back": "الطبق"
+  },
+  {
+    "front": "fünf",
+    "back": "خمسة؛ ٥"
+  },
+  {
+    "front": "die Nummer",
+    "back": "الرقم"
+  },
+  {
+    "front": "zwei",
+    "back": "اثنان؛ ٢"
+  },
+  {
+    "front": "nett",
+    "back": "لطيف"
+  },
+  {
+    "front": "sieben",
+    "back": "سبعة؛ ٧"
+  },
+  {
+    "front": "sechs",
+    "back": "ستة؛ ٦"
+  },
+  {
+    "front": "mein (meine)",
+    "back": "لي"
+  },
+  {
+    "front": "das Telefon",
+    "back": "الهاتف؛ التليفون"
+  },
+  {
+    "front": "drei",
+    "back": "ثلاث؛ ٣"
+  },
+  {
+    "front": "null",
+    "back": "صفر؛ ."
+  },
+  {
+    "front": "das ist meine Lieblingsfarbe",
+    "back": "هذا لوني المفضل"
+  },
+  {
+    "front": "das ist jetzt Daniels Haus",
+    "back": "هذا منزل دانييل الآن"
+  },
+  {
+    "front": "das ist nicht mein Lieblingsauto",
+    "back": "هذه ليست سيارتي المفضلة"
+  },
+  {
+    "front": "gutes Spiel",
+    "back": "لعبة جيدة"
+  },
+  {
+    "front": "aussuchen",
+    "back": "أن تختار"
+  },
+  {
+    "front": "sie hat gewonnen, weil sie besser war",
+    "back": "لقد فازت لأنها كانت الأفضل"
+  },
+  {
+    "front": "ein Gefühl",
+    "back": "إحساس"
+  },
+  {
+    "front": "gut gespielt!",
+    "back": "ملعوبة!"
+  },
+  {
+    "front": "suche dir dein Lieblingstier aus",
+    "back": "اختر حيوانك المفضل"
+  },
+  {
+    "front": "sie liegen jetzt sechs Punkte vorn",
+    "back": "إنهم متقدمون بست نقاط الآن"
+  },
+  {
+    "front": "zur Halbzeit",
+    "back": "في نصف الوقت"
+  },
+  {
+    "front": "in der ersten Halbzeit haben wir keine Punkte gemacht",
+    "back": "لم نحرز أية نقاط في النصف الأول"
+  },
+  {
+    "front": "ich habe die Ergebnisse im Radio gehört",
+    "back": "سمعت النتائج من خلال المذياع"
+  },
+  {
+    "front": "leider gab es keine Plätze mehr",
+    "back": "مع الأسف، لا توجد مقاعد متاحة"
+  },
+  {
+    "front": "was für ein Idiot!",
+    "back": "يا له من أبله!"
+  },
+  {
+    "front": "sollen wir uns in der Halbzeit eine Currywurst holen?",
+    "back": "هل نشتري كاري ورست في استراحة نصف الوقت؟"
+  },
+  {
+    "front": "es sind keine Toiletten frei",
+    "back": "لا توجد حمامات متاحة"
+  },
+  {
+    "front": "vorn",
+    "back": "متقدم؛ مسبق"
+  },
+  {
+    "front": "Punkte machen",
+    "back": "أن تحرز (نقاط)"
+  },
+  {
+    "front": "komplett",
+    "back": "تمامًا"
+  },
+  {
+    "front": "sich konzentrieren",
+    "back": "أن تركز"
+  },
+  {
+    "front": "das Interview",
+    "back": "المقابلة"
+  },
+  {
+    "front": "der Trainer; die Trainerin",
+    "back": "المدرب (المعلم)"
+  },
+  {
+    "front": "der Sitzplatz",
+    "back": "مقعد؛ كرسي"
+  },
+  {
+    "front": "das Radio",
+    "back": "راديو؛ مذياع"
+  },
+  {
+    "front": "die Hälfte",
+    "back": "نصف"
+  },
+  {
+    "front": "der Schiedsrichter; die Schiedsrichterin",
+    "back": "حكم"
+  },
+  {
+    "front": "die Currywurst",
+    "back": "الكاري ورست"
+  },
+  {
+    "front": "ich liebe einen Anderen",
+    "back": "أحب شخصًا آخر"
+  },
+  {
+    "front": "es ist ein Kinderspiel",
+    "back": "إن الأمر في غاية السهولة"
+  },
+  {
+    "front": "was ist deine Telefonnummer?",
+    "back": "ما هو رقم هاتفك؟"
+  },
+  {
+    "front": "acht",
+    "back": "ثمانية؛ ٨"
+  },
+  {
+    "front": "zu groß",
+    "back": "كبير للغاية؛ طويل للغاية"
+  },
+  {
+    "front": "meine Telefonnummer ist ...",
+    "back": "رقم هاتفي هو .."
+  },
+  {
+    "front": "vier",
+    "back": "أربعة؛ ٤"
+  },
+  {
+    "front": "dünn",
+    "back": "رفيع"
+  },
+  {
+    "front": "und du?",
+    "back": "ماذا عنك؟"
+  },
+  {
+    "front": "kühl",
+    "back": "بارد (حرارة)"
+  },
+  {
+    "front": "ich bin kein Deutscher",
+    "back": "أنا لست ألمانيًّا"
+  },
+  {
+    "front": "bist du Deutscher?",
+    "back": "هل أنت ألماني"
+  },
+  {
+    "front": "der Deutsche; die Deutsche",
+    "back": "الألماني"
+  },
+  {
+    "front": "zum Mitnehmen",
+    "back": "طعام جاهز"
+  },
+  {
+    "front": "guten Appetit!",
+    "back": "صحة وعافية!"
+  },
+  {
+    "front": "tschüss",
+    "back": "مع السلامة"
+  },
+  {
+    "front": "kannst du mir helfen?",
+    "back": "هل يمكنك مساعدتي؟ (اسلوب غير رسمي)"
+  },
+  {
+    "front": "einen Tisch für zwei bitte",
+    "back": "طاولة لشخصين من فضلك"
+  },
+  {
+    "front": "ist das in der Nähe?",
+    "back": "هل هذا قريب؟"
+  },
+  {
+    "front": "was ist das WLAN-Passwort?",
+    "back": "ما هو كلمة مرور الواي فاي؟"
+  },
+  {
+    "front": "wo ist der Bahnhof?",
+    "back": "أين محطة القطار؟"
+  },
+  {
+    "front": "super!",
+    "back": "رائع!"
+  },
+  {
+    "front": "wie viel kostet das?",
+    "back": "كم تكلفة ذلك؟"
+  },
+  {
+    "front": "wo sind die Toiletten?",
+    "back": "أين هي دورات المياه؟"
+  },
+  {
+    "front": "tut mir leid",
+    "back": "آسف"
+  },
+  {
+    "front": "ich hätte gerne einen Kaffee bitte",
+    "back": "أريد قهوة، من فضلك"
+  },
+  {
+    "front": "gut, und dir?",
+    "back": "جيد، وأنت؟"
+  },
+  {
+    "front": "wer sonst?",
+    "back": "من كذلك؟"
+  },
+  {
+    "front": "sonst ...",
+    "back": "وإلا .."
+  },
+  {
+    "front": "so ist es nun mal",
+    "back": "هكذا يكون الأمر"
+  },
+  {
+    "front": "es war außer Kontrolle",
+    "back": "خرج الأمر عن السيطرة"
+  },
+  {
+    "front": "gerecht",
+    "back": "هكذا؛ عادل"
+  },
+  {
+    "front": "mir fehlen die Worte",
+    "back": "أنا عاجز عن الكلام"
+  },
+  {
+    "front": "ich habe es vermasselt!",
+    "back": "لقد أفسدت الأمور!"
+  },
+  {
+    "front": "es ist nicht nötig",
+    "back": "لا توجد حاجة"
+  },
+  {
+    "front": "alles ist unter Kontrolle",
+    "back": "كل شيء تحت السيطرة"
+  },
+  {
+    "front": "die Kontrolle",
+    "back": "التحكم؛ السيطرة"
+  },
+  {
+    "front": "vermasseln",
+    "back": "أن تفسد الأمور"
+  },
+  {
+    "front": "ich drehe durch!",
+    "back": "أنا أفقد عقلي"
+  },
+  {
+    "front": "drehen",
+    "back": "أن تدور؛ أن تلف"
+  },
+  {
+    "front": "es könnte heute Abend schneien",
+    "back": "قد يتساقط الثلج هذا المساء"
+  },
+  {
+    "front": "der Erfolg",
+    "back": "النجاح"
+  },
+  {
+    "front": "im Süden heitert es sich wahrscheinlich auf",
+    "back": "من المحتمل أن يتحسن الطقس في الجنوب"
+  },
+  {
+    "front": "wenn er seinen Schirm nicht mitnimmt, wird er klatschnass",
+    "back": "إذا لم يحضر مظلته سوف يبتل"
+  },
+  {
+    "front": "das war ein voller Erfolg!",
+    "back": "كان هذا نجاحًا كاملاً!"
+  },
+  {
+    "front": "leer",
+    "back": "فارغ"
+  },
+  {
+    "front": "voll",
+    "back": "ممتلئ"
+  },
+  {
+    "front": "vielleicht gibt es am Abend Schnee",
+    "back": "ربما يتساقط الثلج هذا المساء"
+  },
+  {
+    "front": "lese immer den Wetterbericht",
+    "back": "يجب قراءة النشرة الجوية دائمًا"
+  },
+  {
+    "front": "jetzt scheint gerade die Sonne",
+    "back": "الشمس تشرق الآن"
+  },
+  {
+    "front": "der Arzt denkt, dass er Medizin braucht",
+    "back": "يعتقد الطبيب إنه بحاجة للدواء"
+  },
+  {
+    "front": "ich habe Bauchschmerzen",
+    "back": "أعاني من ألم في المعدة"
+  },
+  {
+    "front": "Dezember",
+    "back": "ديسمبر"
+  },
+  {
+    "front": "September",
+    "back": "سبتمبر"
+  },
+  {
+    "front": "es ist Juli",
+    "back": "إنه يوليو"
+  },
+  {
+    "front": "Oktober",
+    "back": "أكتوبر"
+  },
+  {
+    "front": "November",
+    "back": "نوفمبر"
+  },
+  {
+    "front": "August",
+    "back": "أغسطس"
+  },
+  {
+    "front": "Juni",
+    "back": "يونيو"
+  },
+  {
+    "front": "Januar",
+    "back": "يناير"
+  },
+  {
+    "front": "zweite",
+    "back": "ثاني"
+  },
+  {
+    "front": "Februar",
+    "back": "فبراير"
+  },
+  {
+    "front": "Mai",
+    "back": "مايو"
+  },
+  {
+    "front": "März",
+    "back": "مارس"
+  },
+  {
+    "front": "das Datum",
+    "back": "التاريخ"
+  },
+  {
+    "front": "erste",
+    "back": "أول"
+  },
+  {
+    "front": "April",
+    "back": "إبريل"
+  },
+  {
+    "front": "zwölfte",
+    "back": "ثاني عشر"
+  },
+  {
+    "front": "wir gehen morgen Abend joggen",
+    "back": "سوف نذهب للجري ليلة الغد"
+  },
+  {
+    "front": "einundzwanzigste",
+    "back": "حادي وعشرين"
+  },
+  {
+    "front": "aufbleiben",
+    "back": "أن تبقى مستيقظًا"
+  },
+  {
+    "front": "dritte",
+    "back": "ثالث"
+  },
+  {
+    "front": "vierte",
+    "back": "رابع"
+  },
+  {
+    "front": "fünfte",
+    "back": "خامس"
+  },
+  {
+    "front": "joggen gehen",
+    "back": "أن تذهب للجري"
+  },
+  {
+    "front": "unwahrscheinlich",
+    "back": "غير محتمل"
+  },
+  {
+    "front": "klatschnass",
+    "back": "مبلل"
+  },
+  {
+    "front": "wahrscheinlich",
+    "back": "محتمل"
+  },
+  {
+    "front": "bewölkt",
+    "back": "غائم"
+  },
+  {
+    "front": "sich aufheitern",
+    "back": "أن تتحسن"
+  },
+  {
+    "front": "es könnte",
+    "back": "قد"
+  },
+  {
+    "front": "der Wetterbericht",
+    "back": "النشرة الجوية"
+  },
+  {
+    "front": "neblig",
+    "back": "ضبابي"
+  },
+  {
+    "front": "der Blitz",
+    "back": "البرق"
+  },
+  {
+    "front": "der Nebel",
+    "back": "الضباب"
+  },
+  {
+    "front": "Religion ist ein wichtiges Thema",
+    "back": "الدين موضوع مهم"
+  },
+  {
+    "front": "das Gewitter",
+    "back": "العاصفة الرعدية"
+  },
+  {
+    "front": "windig",
+    "back": "عاصف"
+  },
+  {
+    "front": "der Schauer",
+    "back": "المطر"
+  },
+  {
+    "front": "der Wind",
+    "back": "الرياح"
+  },
+  {
+    "front": "der Sturm",
+    "back": "العاصفة"
+  },
+  {
+    "front": "ich finde, dass man sich nicht auf Meinungsumfragen verlassen kann",
+    "back": "لا اعتقد أنه من الممكن الاعتماد على استطلاعات الرأي"
+  },
+  {
+    "front": "ich schlage vor, die Steuern zu senken",
+    "back": "اقترح تخفيض الضرائب"
+  },
+  {
+    "front": "findest du, dass der Präsident seine Arbeit gut macht?",
+    "back": "هل تعتقد أن الرئيس موثوق به؟"
+  },
+  {
+    "front": "die nächste Wahl ist in zwei Jahren",
+    "back": "الانتخابات القادمة بعد سنتين"
+  },
+  {
+    "front": "zuverlässig",
+    "back": "موثوق"
+  },
+  {
+    "front": "senken",
+    "back": "أن تخفض"
+  },
+  {
+    "front": "unzuverlässig",
+    "back": "غير موثوق"
+  },
+  {
+    "front": "sich verlassen",
+    "back": "أن تعتمد"
+  },
+  {
+    "front": "wann ist die nächste Wahl?",
+    "back": "متى الانتخابات القادمة؟"
+  },
+  {
+    "front": "... gut machen",
+    "back": "أن تقوم بـ .. بشكل جيد"
+  },
+  {
+    "front": "vorschlagen",
+    "back": "أن تقترح"
+  },
+  {
+    "front": "das Gesundheitssystem",
+    "back": "نظام الرعاية الصحية"
+  },
+  {
+    "front": "das System",
+    "back": "النظام"
+  },
+  {
+    "front": "erhöhen",
+    "back": "أن تزيد"
+  },
+  {
+    "front": "die Religion",
+    "back": "الدين؛ الديانة"
+  },
+  {
+    "front": "das Ergebnis",
+    "back": "النتيجة"
+  },
+  {
+    "front": "die Umwelt",
+    "back": "البيئة"
+  },
+  {
+    "front": "die Meinungsumfrage",
+    "back": "استطلاع للرأي"
+  },
+  {
+    "front": "die Debatte",
+    "back": "المناظرة"
+  },
+  {
+    "front": "die Stimme",
+    "back": "الصوت"
+  },
+  {
+    "front": "ich habe meine Zahnbürste nicht mitgenommen",
+    "back": "لم أحضر فرشاة أسناني"
+  },
+  {
+    "front": "der Kandidat; die Kandidatin",
+    "back": "المرشح"
+  },
+  {
+    "front": "die Wahl",
+    "back": "الانتخابات؛ الاختيار"
+  },
+  {
+    "front": "wir sind in ein nettes Hotel am Meer gefahren",
+    "back": "ذهبنا إلى فندق لطيف بجوار البحر"
+  },
+  {
+    "front": "das ist mir egal",
+    "back": "أنا لا أمانع"
+  },
+  {
+    "front": "der Zug",
+    "back": "القطار"
+  },
+  {
+    "front": "das Frühstück",
+    "back": "الإفطار"
+  },
+  {
+    "front": "durcheinander",
+    "back": "مرتبك"
+  },
+  {
+    "front": "das Trinkgeld",
+    "back": "البقشيش"
+  },
+  {
+    "front": "das Stück",
+    "back": "القطعة"
+  },
+  {
+    "front": "der Reiseführer",
+    "back": "الدليل (كتاب)"
+  },
+  {
+    "front": "da drüben",
+    "back": "هناك"
+  },
+  {
+    "front": "die Karte",
+    "back": "الخريطة؛ البطاقة"
+  },
+  {
+    "front": "wohin",
+    "back": "أين (إلى)"
+  },
+  {
+    "front": "das Bargeld",
+    "back": "النقود"
+  },
+  {
+    "front": "die Innenstadt",
+    "back": "مركز المدينة"
+  },
+  {
+    "front": "wir haben uns verlaufen",
+    "back": "نحن تائهون"
+  },
+  {
+    "front": "wohin gehst du?",
+    "back": "إلى أين تذهب؟"
+  },
+  {
+    "front": "das Abendessen",
+    "back": "العشاء"
+  },
+  {
+    "front": "die Bücherei",
+    "back": "المكتبة"
+  },
+  {
+    "front": "der Ausländer; die Ausländerin",
+    "back": "الأجنبي"
+  },
+  {
+    "front": "das Zentrum",
+    "back": "المركز"
+  },
+  {
+    "front": "die Stadt",
+    "back": "المدينة"
+  },
+  {
+    "front": "sich verlaufen",
+    "back": "أن تضل (نفسك)"
+  },
+  {
+    "front": "plötzlich",
+    "back": "فجأة"
+  },
+  {
+    "front": "ich bekam solche Angst ...",
+    "back": "شعرت بالخوف حتى .."
+  },
+  {
+    "front": "er war ein bisschen enttäuscht",
+    "back": "كان مثبطًا بعض الشيء"
+  },
+  {
+    "front": "plötzlich bekam ich große Angst",
+    "back": "أحسست فجأة بالخوف الشديد"
+  },
+  {
+    "front": "... dass ich mein Eis fallen ließ",
+    "back": ".. أني أسقطت بوظتي"
+  },
+  {
+    "front": "ein kleines bisschen",
+    "back": "بعض الشيء"
+  },
+  {
+    "front": "was machst du morgen?",
+    "back": "ماذا ستفعل غدًا؟"
+  },
+  {
+    "front": "spazieren gehen",
+    "back": "أن تذهب للتمشية"
+  },
+  {
+    "front": "möchtest du spazieren gehen?",
+    "back": "هل تريد الذهاب للتمشية؟"
+  },
+  {
+    "front": "rennen",
+    "back": "أن تجري"
+  },
+  {
+    "front": "nach Hause gehen",
+    "back": "أن تعود للمنزل"
+  },
+  {
+    "front": "ich möchte heute Nachmittag schwimmen gehen",
+    "back": "أريد أن أذهب للسباحة هذا الأصيل"
+  },
+  {
+    "front": "was möchtest du heute machen?",
+    "back": "ماذا تريد أن تفعل اليوم؟"
+  },
+  {
+    "front": "ausgehen",
+    "back": "أن تخرج"
+  },
+  {
+    "front": "heute Abend",
+    "back": "الليلة"
+  },
+  {
+    "front": "der Nachmittag",
+    "back": "الأصيل"
+  },
+  {
+    "front": "schwimmen",
+    "back": "أن تسبح"
+  },
+  {
+    "front": "schwimmen gehen",
+    "back": "أن تذهب للسباحة"
+  },
+  {
+    "front": "morgen früh",
+    "back": "صباح الغد"
+  },
+  {
+    "front": "der Mittag",
+    "back": "الظهيرة"
+  },
+  {
+    "front": "heute Nachmittag",
+    "back": "هذا الأصيل"
+  },
+  {
+    "front": "sie ist blond",
+    "back": "إنها شقراء"
+  },
+  {
+    "front": "ich schreibe jeden Tag Geschichten",
+    "back": "أنا أكتب القصص كل يوم"
+  },
+  {
+    "front": "ich bin Journalist",
+    "back": "أنا صحفي"
+  },
+  {
+    "front": "tragen",
+    "back": "أن تلبس؛ أن تحمل"
+  },
+  {
+    "front": "sie trägt manchmal ein rotes Kleid",
+    "back": "إنها ترتدي فستانًا أحمرًا أحيانًا"
+  },
+  {
+    "front": "bluten",
+    "back": "أن تنزف"
+  },
+  {
+    "front": "du solltest zu einem Arzt gehen",
+    "back": "ينبغي أن ترى طبيب"
+  },
+  {
+    "front": "die Krawatte",
+    "back": "رابطة العنق"
+  },
+  {
+    "front": "der Schüler; die Schülerin",
+    "back": "الطالب (في المدرسة)"
+  },
+  {
+    "front": "blond",
+    "back": "أشقر"
+  },
+  {
+    "front": "aufgeregt",
+    "back": "متحمس؛ متوتر"
+  },
+  {
+    "front": "wach sein",
+    "back": "أن تستيقظ"
+  },
+  {
+    "front": "Angst bekommen",
+    "back": "أن تخاف"
+  },
+  {
+    "front": "nervös",
+    "back": "متوتر"
+  },
+  {
+    "front": "besorgt",
+    "back": "قلق"
+  },
+  {
+    "front": "weinen",
+    "back": "أن تبكي"
+  },
+  {
+    "front": "enttäuscht",
+    "back": "مثبط"
+  },
+  {
+    "front": "die Angst",
+    "back": "الخوف"
+  },
+  {
+    "front": "fallen lassen",
+    "back": "أن توقع (شيء)"
+  },
+  {
+    "front": "die Grenze",
+    "back": "الحدود"
+  },
+  {
+    "front": "die Pinkelpause",
+    "back": "استراحة التواليت"
+  },
+  {
+    "front": "der Rucksack",
+    "back": "حقيبة الظهر"
+  },
+  {
+    "front": "die Pause",
+    "back": "الاستراحة"
+  },
+  {
+    "front": "der Schlafsack",
+    "back": "حقيبة النوم"
+  },
+  {
+    "front": "der Regenwald",
+    "back": "الغابة المطيرة"
+  },
+  {
+    "front": "das Eis",
+    "back": "الأيس كريم؛ البوظة"
+  },
+  {
+    "front": "der Wald",
+    "back": "الغابة"
+  },
+  {
+    "front": "der Hubschrauber",
+    "back": "المروحية"
+  },
+  {
+    "front": "die Zahnbürste",
+    "back": "فرشاة الأسنان"
+  },
+  {
+    "front": "wir haben früher in Amerika gelebt, aber wir sind umgezogen",
+    "back": "كنا نعيش في أمريكا ولكننا انتقلنا إلى مكان آخر"
+  },
+  {
+    "front": "meine Großeltern sind, als sie jung waren, nach Afrika gegangen",
+    "back": "ذهب أجدادي إلى إفريقيا عندما كانا شابين"
+  },
+  {
+    "front": "wir hatten früher ein kleines Geschäft, aber jetzt nicht mehr",
+    "back": "كنا نملك عملاً خاصًا، ولكن ليس بعد الآن"
+  },
+  {
+    "front": "die Wanderschuhe",
+    "back": "حذاء طويل للمشي"
+  },
+  {
+    "front": "als",
+    "back": "عندما؛ عن؛ مثل"
+  },
+  {
+    "front": "das Haar",
+    "back": "الشعر"
+  },
+  {
+    "front": "die Kellnerin",
+    "back": "النادلة"
+  },
+  {
+    "front": "Herr",
+    "back": "السيد"
+  },
+  {
+    "front": "der Student; die Studentin",
+    "back": "الطالب (في الجامعة)"
+  },
+  {
+    "front": "der Professor; die Professorin",
+    "back": "الأستاذ"
+  },
+  {
+    "front": "der Kellner",
+    "back": "النادل"
+  },
+  {
+    "front": "ansehen",
+    "back": "أن تنظر (إلى ..)"
+  },
+  {
+    "front": "anprobieren",
+    "back": "أن تجرب"
+  },
+  {
+    "front": "ich brauche einen Moment, um nachzudenken",
+    "back": "احتاج إلى لحظة للتفكير"
+  },
+  {
+    "front": "alles",
+    "back": "كل شيء"
+  },
+  {
+    "front": "wir haben ein Problem",
+    "back": "لدينا مشكلة"
+  },
+  {
+    "front": "ich will das Theater finden",
+    "back": "أريد أن أجد المسرح"
+  },
+  {
+    "front": "mein Gepäck ist zu schwer",
+    "back": "حقائبي ثقيلة للغاية"
+  },
+  {
+    "front": "der Morgen",
+    "back": "الصباح"
+  },
+  {
+    "front": "wir müssen ein Taxi nehmen",
+    "back": "يجب أن نأخذ تاكسي"
+  },
+  {
+    "front": "der Koffer",
+    "back": "الحقيبة"
+  },
+  {
+    "front": "zeigen",
+    "back": "أن تعرض؛ أن تظهر"
+  },
+  {
+    "front": "du musst eine Fahrkarte und ein Visum haben",
+    "back": "يجب أن تكون معك تذكرة وتأشيرة"
+  },
+  {
+    "front": "erfolgreich",
+    "back": "ناجح"
+  },
+  {
+    "front": "wir haben früher im Ausland gewohnt",
+    "back": "كنا نعيش في الخارج"
+  },
+  {
+    "front": "unterrichten",
+    "back": "أن تعلم"
+  },
+  {
+    "front": "nicht mehr",
+    "back": "ليس بعد الآن"
+  },
+  {
+    "front": "... aber jetzt nicht mehr",
+    "back": ".. لكن ليس بعد الآن"
+  },
+  {
+    "front": "japanisch",
+    "back": "ياباني"
+  },
+  {
+    "front": "chinesisch",
+    "back": "صيني"
+  },
+  {
+    "front": "Ihre Frau ist schwanger",
+    "back": "زوجتك حامل"
+  },
+  {
+    "front": "Sie haben eine seltene Krankheit",
+    "back": "لديك مرض نادر"
+  },
+  {
+    "front": "Sie sterben nicht",
+    "back": "أنت لن تموت"
+  },
+  {
+    "front": "üblich",
+    "back": "شائع"
+  },
+  {
+    "front": "bitte setzen Sie sich",
+    "back": "اجلس من فضلك"
+  },
+  {
+    "front": "sterben",
+    "back": "أن تموت"
+  },
+  {
+    "front": "selten",
+    "back": "نادر"
+  },
+  {
+    "front": "verletzt",
+    "back": "مصاب"
+  },
+  {
+    "front": "ich muss Ihre Brust untersuchen",
+    "back": "يجب أن أفحص صدرك"
+  },
+  {
+    "front": "schwanger",
+    "back": "حامل"
+  },
+  {
+    "front": "sich setzen",
+    "back": "أن تجلس"
+  },
+  {
+    "front": "untersuchen",
+    "back": "أن تفحص"
+  },
+  {
+    "front": "sich hinlegen",
+    "back": "أن تستلقي"
+  },
+  {
+    "front": "das Ebenbild",
+    "back": "صورة طبق الأصل"
+  },
+  {
+    "front": "der Herzinfarkt",
+    "back": "النوبة القلبية"
+  },
+  {
+    "front": "die Grippe",
+    "back": "الإنفلونزا"
+  },
+  {
+    "front": "die Krankheit",
+    "back": "المرض"
+  },
+  {
+    "front": "der Schnitt",
+    "back": "القطع؛ الجرح"
+  },
+  {
+    "front": "das Herz",
+    "back": "القلب"
+  },
+  {
+    "front": "Hals- und Beinbruch!",
+    "back": "حظ سعيد!"
+  },
+  {
+    "front": "welche Stadt sollten wir besuchen?",
+    "back": "أية مدينة ينبغي أن نزور؟"
+  },
+  {
+    "front": "du musst deinen Reisepass im Flughafen zeigen",
+    "back": "يجب أن تظهر جواز سفرك في المطار"
+  },
+  {
+    "front": "der Reisepass",
+    "back": "جواز السفر"
+  },
+  {
+    "front": "der Flughafen",
+    "back": "المطار"
+  },
+  {
+    "front": "die Bordkarte",
+    "back": "بطاقة الصعود"
+  },
+  {
+    "front": "die Fahrkarte",
+    "back": "التذكرة"
+  },
+  {
+    "front": "das Gepäck",
+    "back": "الحقائب"
+  },
+  {
+    "front": "das Terminal",
+    "back": "المحطة"
+  },
+  {
+    "front": "der Bus",
+    "back": "الحافلة"
+  },
+  {
+    "front": "das Neujahr",
+    "back": "العام الجديد"
+  },
+  {
+    "front": "guten Rutsch!",
+    "back": "عام جديد سعيد! (تقال في 31 ديسمبر)"
+  },
+  {
+    "front": "frohe Weihnachten!",
+    "back": "عيد ميلاد مجيد!"
+  },
+  {
+    "front": "das Visum",
+    "back": "التأشيرة"
+  },
+  {
+    "front": "ist doch egal",
+    "back": "لا تبالي"
+  },
+  {
+    "front": "das Weihnachten",
+    "back": "عيد الميلاد"
+  },
+  {
+    "front": "das Land",
+    "back": "الدولة"
+  },
+  {
+    "front": "was auch immer",
+    "back": "أي شيء"
+  },
+  {
+    "front": "Gott sei Dank!",
+    "back": "الحمد لله!"
+  },
+  {
+    "front": "so Zeug",
+    "back": "أشياء من هذا القبيل"
+  },
+  {
+    "front": "keine Panik",
+    "back": "لا تهلع"
+  },
+  {
+    "front": "die Panik",
+    "back": "الهلع"
+  },
+  {
+    "front": "das Zeug",
+    "back": "الأشياء"
+  },
+  {
+    "front": "ich schätze mal schon",
+    "back": "أظن هكذا"
+  },
+  {
+    "front": "warte mal",
+    "back": "انتظر لحظة"
+  },
+  {
+    "front": "sich übergeben",
+    "back": "أن تتقيأ"
+  },
+  {
+    "front": "schlimm",
+    "back": "سيء"
+  },
+  {
+    "front": "bildschön",
+    "back": "صورة مثالية"
+  },
+  {
+    "front": "schlimmer kann es nicht mehr werden",
+    "back": "الأمر لن يسوء أكثر من ذلك"
+  },
+  {
+    "front": "das Anfängerglück",
+    "back": "حظ المبتدئين"
+  },
+  {
+    "front": "das war doch kein Tor!",
+    "back": "لم يكن ذلك أبدًا هدف!"
+  },
+  {
+    "front": "schick ihn vom Platz!",
+    "back": "إرسله بعيدًا!"
+  },
+  {
+    "front": "geh nach Hause!",
+    "back": "عد للمنزل!"
+  },
+  {
+    "front": "der Anfänger; die Anfängerin",
+    "back": "مبتدئ"
+  },
+  {
+    "front": "das war ein Foul!",
+    "back": "كان هذا خطأً!"
+  },
+  {
+    "front": "Basketball ist die beliebteste Sportart",
+    "back": "كرة السلة في الرياضة الأكثر شعبية"
+  },
+  {
+    "front": "er ist der Spieler des Jahres",
+    "back": "إنه لاعب العام"
+  },
+  {
+    "front": "das ist das größte Stadion in Europa",
+    "back": "هذا أكبر استاد في أوروبا"
+  },
+  {
+    "front": "er war der Spieler des Tages",
+    "back": "لقد كان رجل المباراة"
+  },
+  {
+    "front": "unterhaltsam",
+    "back": "مسلي"
+  },
+  {
+    "front": "er ist ein sehr talentierter Spieler",
+    "back": "إنه لاعب موهوب جدًا"
+  },
+  {
+    "front": "beliebt",
+    "back": "شعبي؛ شائع"
+  },
+  {
+    "front": "die meisten",
+    "back": "معظم"
+  },
+  {
+    "front": "das ist das Spiel des Jahrhunderts",
+    "back": "إنها مباراة القرن!"
+  },
+  {
+    "front": "talentiert",
+    "back": "موهوب"
+  },
+  {
+    "front": "... vom Platz schicken",
+    "back": "أن ترسل .. بعيدًا"
+  },
+  {
+    "front": "der größte ...",
+    "back": "الأكبر ..."
+  },
+  {
+    "front": "der Spieler des Tages",
+    "back": "رجل المباراة"
+  },
+  {
+    "front": "das Tor",
+    "back": "الهدف؛ الجول"
+  },
+  {
+    "front": "der Spieler; die Spielerin",
+    "back": "اللاعب"
+  },
+  {
+    "front": "die Weltmeisterschaft",
+    "back": "كأس العالم"
+  },
+  {
+    "front": "das Match",
+    "back": "المباراة"
+  },
+  {
+    "front": "das Jahrhundert",
+    "back": "القرن"
+  },
+  {
+    "front": "das Stadion",
+    "back": "الاستاد"
+  },
+  {
+    "front": "das Foul",
+    "back": "الخطأ"
+  },
+  {
+    "front": "der Manager; die Managerin",
+    "back": "المدير"
+  },
+  {
+    "front": "wenn es schneit, können wir einen Schneemann bauen",
+    "back": "إذا تساقط الثلج، نستطيع أن نصنع رجل ثلج"
+  },
+  {
+    "front": "das Team",
+    "back": "الفريق"
+  },
+  {
+    "front": "wir sind rausgegangen, weil es aufgehört hat zu regnen",
+    "back": "توقف المطر فخرجنا"
+  },
+  {
+    "front": "du wirst nass",
+    "back": "سوف تبتل"
+  },
+  {
+    "front": "wenn es regnet, wirst du nass",
+    "back": "إذا امطرت سوف تبتل"
+  },
+  {
+    "front": "mir ist viel zu heiß",
+    "back": "أشعر بالكثير من الحر"
+  },
+  {
+    "front": "dann zieh deinen Mantel aus",
+    "back": "اخلع معطفك إذًا"
+  },
+  {
+    "front": "reingehen",
+    "back": "أن تذهب للداخل"
+  },
+  {
+    "front": "viel zu",
+    "back": "للغاية"
+  },
+  {
+    "front": "wenn",
+    "back": "إذا"
+  },
+  {
+    "front": "drinnen",
+    "back": "داخل"
+  },
+  {
+    "front": "rausgehen",
+    "back": "أن تذهب للخارج"
+  },
+  {
+    "front": "trocken",
+    "back": "جاف"
+  },
+  {
+    "front": "... ausziehen",
+    "back": "أن تخلع .."
+  },
+  {
+    "front": "bauen",
+    "back": "أن تبني"
+  },
+  {
+    "front": "der Badeanzug",
+    "back": "رداء البحر"
+  },
+  {
+    "front": "die Badehose",
+    "back": "سروال البحر"
+  },
+  {
+    "front": "anziehen",
+    "back": "أن ترتدي .."
+  },
+  {
+    "front": "nass",
+    "back": "مبلل"
+  },
+  {
+    "front": "der Schneemann",
+    "back": "رجل الثلج"
+  },
+  {
+    "front": "schneien",
+    "back": "أن يتساقط الثلج"
+  },
+  {
+    "front": "der Regenmantel",
+    "back": "معطف المطر"
+  },
+  {
+    "front": "der Schnee",
+    "back": "الثلج"
+  },
+  {
+    "front": "der Termin",
+    "back": "الموعد"
+  },
+  {
+    "front": "egal",
+    "back": "غير هام"
+  },
+  {
+    "front": "wann ist dein Date?",
+    "back": "متى موعدك؟"
+  },
+  {
+    "front": "pass auf dich auf",
+    "back": "انتبه"
+  },
+  {
+    "front": "keine Sorge",
+    "back": "لا داعي للقلق"
+  },
+  {
+    "front": "die Sekunde",
+    "back": "الثانية"
+  },
+  {
+    "front": "wie spät ist es?",
+    "back": "كم الساعة؟"
+  },
+  {
+    "front": "weißt du, was ich meine?",
+    "back": "هل تعرف ما أعني؟"
+  },
+  {
+    "front": "welche",
+    "back": "أي؛ الذي"
+  },
+  {
+    "front": "die Uhrzeit",
+    "back": "الوقت"
+  },
+  {
+    "front": "los",
+    "back": "مفكك"
+  },
+  {
+    "front": "ach so ...",
+    "back": "أنا أرى ...؛ فهمت .."
+  },
+  {
+    "front": "aufpassen",
+    "back": "أن تنتبه؛ أن تحترس"
+  },
+  {
+    "front": "die Zeit",
+    "back": "الوقت؛ الزمن"
+  },
+  {
+    "front": "sich Sorgen machen",
+    "back": "أن تقلق"
+  },
+  {
+    "front": "früh",
+    "back": "مبكر"
+  },
+  {
+    "front": "die Uhr",
+    "back": "الساعة"
+  },
+  {
+    "front": "das Treffen",
+    "back": "الاجتماع"
+  },
+  {
+    "front": "es ist zehn vor zwei",
+    "back": "إنها عشر دقائق حتى الثانية"
+  },
+  {
+    "front": "es ist sechs Minuten nach fünf",
+    "back": "إنها ست دقائق بعد الخامسة"
+  },
+  {
+    "front": "der Sonnenschein",
+    "back": "نور الشمس"
+  },
+  {
+    "front": "regnen",
+    "back": "أن تمطر"
+  },
+  {
+    "front": "die Sonne",
+    "back": "الشمس"
+  },
+  {
+    "front": "der Mond",
+    "back": "القمر"
+  },
+  {
+    "front": "der Regen",
+    "back": "المطر"
+  },
+  {
+    "front": "eigentlich kontrollieren Politiker nichts",
+    "back": "الواقع أن الساسة لا يتحكمون في أي شيء"
+  },
+  {
+    "front": "der Himmel",
+    "back": "السماء"
+  },
+  {
+    "front": "das Volk will Frieden",
+    "back": "يرغب الشعب في السلام"
+  },
+  {
+    "front": "Politiker versprechen immer, das Gesetz zu ändern",
+    "back": "دائمًا ما يعد الساسة بتغيير القانون"
+  },
+  {
+    "front": "Krieg ist nie nötig",
+    "back": "لا تكون الحرب ضرورية أبدًا"
+  },
+  {
+    "front": "kontrollieren",
+    "back": "أن تتحكم"
+  },
+  {
+    "front": "versprechen",
+    "back": "أن تعد"
+  },
+  {
+    "front": "ändern",
+    "back": "أن تغير؛ أن تتغير"
+  },
+  {
+    "front": "die Steuern",
+    "back": "الضرائب"
+  },
+  {
+    "front": "die Wirtschaft",
+    "back": "الاقتصاد"
+  },
+  {
+    "front": "nötig",
+    "back": "ضروري؛ مطلوب"
+  },
+  {
+    "front": "das Gesetz",
+    "back": "القانون"
+  },
+  {
+    "front": "die Diskussion",
+    "back": "المناقشة"
+  },
+  {
+    "front": "das Volk",
+    "back": "الشعب"
+  },
+  {
+    "front": "der Frieden",
+    "back": "السلام"
+  },
+  {
+    "front": "der Krieg",
+    "back": "الحرب"
+  },
+  {
+    "front": "bitte zeig uns diese Bilder nicht nochmal",
+    "back": "من فضلك لا تعرض علينا تلك الصور مرة أخرى"
+  },
+  {
+    "front": "wir sind in ein abgelegenes Dorf gefahren",
+    "back": "لقد ذهبنا إلى قرية بعيدة"
+  },
+  {
+    "front": "ich möchte diese Geschichte nochmal hören",
+    "back": "أريد سماع تلك القصة مرة أخرى"
+  },
+  {
+    "front": "zeig uns das Video nochmal",
+    "back": "اعرض علينا ذلك الفيديو مرة أخرى"
+  },
+  {
+    "front": "wollt ihr unsere Fotos sehen?",
+    "back": "هل ترغبون في رؤية صورنا؟"
+  },
+  {
+    "front": "das ist ein Foto von mir",
+    "back": "هذه صورة لي"
+  },
+  {
+    "front": "diese",
+    "back": "هؤلاء؛ أولئك"
+  },
+  {
+    "front": "nochmal",
+    "back": "مرة أخرى"
+  },
+  {
+    "front": "fantastisch",
+    "back": "رائع"
+  },
+  {
+    "front": "wehtun",
+    "back": "أن تتألم"
+  },
+  {
+    "front": "es tut weh",
+    "back": "إنه مؤلم"
+  },
+  {
+    "front": "fühlen",
+    "back": "أن تشعر؛ أن تحس"
+  },
+  {
+    "front": "der Anwalt; die Anwältin",
+    "back": "المحامي"
+  },
+  {
+    "front": "der Arzt; die Ärztin",
+    "back": "الطبيب"
+  },
+  {
+    "front": "der Künstler; die Künstlerin",
+    "back": "الفنان"
+  },
+  {
+    "front": "es ist in dieser Straße",
+    "back": "إنه في هذا الشارع"
+  },
+  {
+    "front": "langsamer",
+    "back": "أبطأ"
+  },
+  {
+    "front": "China",
+    "back": "الصين"
+  },
+  {
+    "front": "der Lehrer; die Lehrerin",
+    "back": "المدرس؛ المعلم"
+  },
+  {
+    "front": "Kanada",
+    "back": "كندا"
+  },
+  {
+    "front": "Korea",
+    "back": "كوريا"
+  },
+  {
+    "front": "der Schriftsteller; die Schriftstellerin",
+    "back": "الكاتب"
+  },
+  {
+    "front": "der Zahnarzt; die Zahnärztin",
+    "back": "طبيب الأسنان"
+  },
+  {
+    "front": "Frankreich",
+    "back": "فرنسا"
+  },
+  {
+    "front": "Schottland",
+    "back": "إسكتلندا"
+  },
+  {
+    "front": "Japan",
+    "back": "اليابان"
+  },
+  {
+    "front": "Italien",
+    "back": "إيطاليا"
+  },
+  {
+    "front": "Sie sprechen zu schnell",
+    "back": "أنت تتحدث بشكل سريع للغاية"
+  },
+  {
+    "front": "Schweden",
+    "back": "السويد"
+  },
+  {
+    "front": "Norwegen",
+    "back": "النرويج"
+  },
+  {
+    "front": "dieser (diese; dieses)",
+    "back": "هذا؛ ذلك"
+  },
+  {
+    "front": "das Tier",
+    "back": "الحيوان"
+  },
+  {
+    "front": "abgelegen",
+    "back": "بعيد"
+  },
+  {
+    "front": "unglaublich",
+    "back": "لا يصدق"
+  },
+  {
+    "front": "die Insel",
+    "back": "الجزيرة"
+  },
+  {
+    "front": "das Dorf",
+    "back": "القرية"
+  },
+  {
+    "front": "das Buffet",
+    "back": "البوفيه"
+  },
+  {
+    "front": "die Sicht",
+    "back": "المنظر"
+  },
+  {
+    "front": "der Löwe",
+    "back": "الأسد"
+  },
+  {
+    "front": "der Esel",
+    "back": "الحمار"
+  },
+  {
+    "front": "treu",
+    "back": "وفي؛ صادق"
+  },
+  {
+    "front": "dumm",
+    "back": "غبي"
+  },
+  {
+    "front": "das Pferd",
+    "back": "الحصان"
+  },
+  {
+    "front": "er ist nie glücklich",
+    "back": "إنه دائمًا غير سعيد"
+  },
+  {
+    "front": "der Welpe",
+    "back": "الجرو"
+  },
+  {
+    "front": "mutig",
+    "back": "شجاع"
+  },
+  {
+    "front": "frei wie ein Vogel",
+    "back": "حر كالعصفور"
+  },
+  {
+    "front": "ich bin wütend, weil ich Hunger habe",
+    "back": "أنا غاضب لأني جائع"
+  },
+  {
+    "front": "klug",
+    "back": "ذكي"
+  },
+  {
+    "front": "das Schaf",
+    "back": "الخروف"
+  },
+  {
+    "front": "wie alt ist er?",
+    "back": "كم يبلغ من العمر؟"
+  },
+  {
+    "front": "warum bist du so traurig?",
+    "back": "لماذا أنت حزين هكذا؟"
+  },
+  {
+    "front": "zu viel",
+    "back": "كثير للغاية"
+  },
+  {
+    "front": "... weil du krank bist",
+    "back": ".. لأنك مريض"
+  },
+  {
+    "front": "still",
+    "back": "هادئ"
+  },
+  {
+    "front": "er ist zwölf Jahre alt",
+    "back": "يبلغ من العمر اثنى عشر عامًا"
+  },
+  {
+    "front": "weil",
+    "back": "لأن"
+  },
+  {
+    "front": "die Wohnung",
+    "back": "الشقة"
+  },
+  {
+    "front": "das Foto",
+    "back": "الصورة"
+  },
+  {
+    "front": "das Video",
+    "back": "الفيديو"
+  },
+  {
+    "front": "das Souvenir",
+    "back": "التذكار"
+  },
+  {
+    "front": "sie können viele Dinge gut",
+    "back": "إنهم يجيدون الكثير من الأشياء"
+  },
+  {
+    "front": "ich finde Mathe schwierig",
+    "back": "اعتقد أن الرياضيات صعبة"
+  },
+  {
+    "front": "er kann gut Klavier spielen",
+    "back": "إنه يجيد عزف البيانو"
+  },
+  {
+    "front": "sie können zum Beispiel ziemlich gut Mathe",
+    "back": "إنهم يجيدون الرياضيات على سبيل المثال"
+  },
+  {
+    "front": "sie kann besonders gut Gitarre spielen",
+    "back": "إنها تجيد العزف على الجيتار على الأخص"
+  },
+  {
+    "front": "zum Beispiel",
+    "back": "على سبيل المثال"
+  },
+  {
+    "front": "ich kann nicht gut Witze erzählen",
+    "back": "أنا لا أجيد إلقاء المزح"
+  },
+  {
+    "front": "gefährlich",
+    "back": "خطر"
+  },
+  {
+    "front": "schwierig",
+    "back": "صعب"
+  },
+  {
+    "front": "besonders",
+    "back": "على الأخص"
+  },
+  {
+    "front": "zuhören",
+    "back": "أن تنصت (لشخص)"
+  },
+  {
+    "front": "backen",
+    "back": "أن تخبز"
+  },
+  {
+    "front": "das Klavier",
+    "back": "البيانو"
+  },
+  {
+    "front": "die Gitarre",
+    "back": "الجيتار"
+  },
+  {
+    "front": "Rad fahren",
+    "back": "أن تركب دراجة"
+  },
+  {
+    "front": "Gitarre spielen",
+    "back": "أن تعزف الجيتار"
+  },
+  {
+    "front": "... nicht gut können",
+    "back": "أن تكون سيء في .."
+  },
+  {
+    "front": "das Fahrrad",
+    "back": "الدراجة"
+  },
+  {
+    "front": "der Witz",
+    "back": "المزحة"
+  },
+  {
+    "front": "... gut können",
+    "back": "أن تكون جيد في .."
+  },
+  {
+    "front": "das Zimmer",
+    "back": "الغرفة"
+  },
+  {
+    "front": "du bist immer glücklich",
+    "back": "أنت سعيد دائمًا"
+  },
+  {
+    "front": "was ist los?",
+    "back": "ما الأمر؟"
+  },
+  {
+    "front": "kann ich Ihnen eine Frage stellen?",
+    "back": "هل استطيع أن أسألك سؤالاً؟"
+  },
+  {
+    "front": "es ist zwei Uhr",
+    "back": "إنها الثانية"
+  },
+  {
+    "front": "ist es möglich ... ?",
+    "back": "هل من الممكن ..؟"
+  },
+  {
+    "front": "es ist acht Uhr dreißig",
+    "back": "إنها الثامنة والنصف"
+  },
+  {
+    "front": "anhalten",
+    "back": "أن تتوقف (عن الحركة)"
+  },
+  {
+    "front": "eine Frage stellen",
+    "back": "أن تسأل سؤالاً"
+  },
+  {
+    "front": "es ist wirklich teuer",
+    "back": "إنه غالي حقًا"
+  },
+  {
+    "front": "ich brauche einen neuen Hut",
+    "back": "احتاج إلى قبعة جديدة"
+  },
+  {
+    "front": "folgen",
+    "back": "أن تتبع"
+  },
+  {
+    "front": "das Gebäude",
+    "back": "المبنى؛ الهيكل"
+  },
+  {
+    "front": "abbiegen",
+    "back": "أن تستدير"
+  },
+  {
+    "front": "die Straße",
+    "back": "الشارع؛ الطريق"
+  },
+  {
+    "front": "wie schwer kann es sein?",
+    "back": "ما مدى صعوبته؟"
+  },
+  {
+    "front": "es ist nicht so einfach",
+    "back": "الأمر ليس بهذه البساطة"
+  },
+  {
+    "front": "auf welche Weise?",
+    "back": "بأي طريقة؟"
+  },
+  {
+    "front": "das geht dich nichts an",
+    "back": "هذا الأمر لا يخصك"
+  },
+  {
+    "front": "was ist deine Meinung?",
+    "back": "ما هو رأيك؟"
+  },
+  {
+    "front": "die Meinung",
+    "back": "الرأي"
+  },
+  {
+    "front": "die Weise",
+    "back": "الطريقة؛ الأسلوب"
+  },
+  {
+    "front": "der Schritt",
+    "back": "الخطوة"
+  },
+  {
+    "front": "was ist der nächste Schritt?",
+    "back": "ما هي الخطوة التالية؟"
+  },
+  {
+    "front": "bist du sicher?",
+    "back": "هل أنت متأكد؟"
+  },
+  {
+    "front": "die Regierung hat nicht viel Macht",
+    "back": "لا تملك الحكومة الكثير من السلطة"
+  },
+  {
+    "front": "die Kanzlerin ist eine hervorragende Anführerin",
+    "back": "المستشار قائد ممتاز"
+  },
+  {
+    "front": "gibt es in den USA einen König?",
+    "back": "هل يوجد ملك في الولايات المتحدة؟"
+  },
+  {
+    "front": "versuchen",
+    "back": "أن تحاول"
+  },
+  {
+    "front": "lass es uns versuchen",
+    "back": "فلنحاول"
+  },
+  {
+    "front": "es gibt keinen König und keine Königin in den USA",
+    "back": "لا يوجد ملك أو ملكة في الولايات المتحدة"
+  },
+  {
+    "front": "der erste Präsident von Deutschland war ...",
+    "back": "أول رئيس لألمانيا كان .."
+  },
+  {
+    "front": "hervorragend",
+    "back": "ممتاز"
+  },
+  {
+    "front": "wer war der erste Präsident von Deutschland?",
+    "back": "من هو أول رئيس لألمانيا؟"
+  },
+  {
+    "front": "kommunistisch",
+    "back": "شيوعي"
+  },
+  {
+    "front": "der Republikaner; die Republikanerin",
+    "back": "الجمهوري"
+  },
+  {
+    "front": "der Soldat; die Soldatin",
+    "back": "الجندي"
+  },
+  {
+    "front": "die Macht",
+    "back": "السلطة"
+  },
+  {
+    "front": "der Demokrat; die Demokratin",
+    "back": "الديمقراطي"
+  },
+  {
+    "front": "demokratisch",
+    "back": "ديمقراطي"
+  },
+  {
+    "front": "konservativ",
+    "back": "محافظ"
+  },
+  {
+    "front": "der General; die Generalin",
+    "back": "الجنرال"
+  },
+  {
+    "front": "nehmen Sie Kreditkarten an?",
+    "back": "هل تقبل البطاقات الائتمانية؟"
+  },
+  {
+    "front": "hätten Sie gern mehr Bier?",
+    "back": "هل تريد المزيد من البيرة؟"
+  },
+  {
+    "front": "frühstücken",
+    "back": "تناول الإفطار"
+  },
+  {
+    "front": "das da",
+    "back": "ذلك"
+  },
+  {
+    "front": "die Kreditkarte",
+    "back": "البطاقة الائتمانية"
+  },
+  {
+    "front": "weniger",
+    "back": "أقل"
+  },
+  {
+    "front": "das Militär",
+    "back": "الجيش"
+  },
+  {
+    "front": "die Regierung",
+    "back": "الحكومة"
+  },
+  {
+    "front": "der Anführer; die Anführerin",
+    "back": "القائد"
+  },
+  {
+    "front": "der Minister; die Ministerin",
+    "back": "الوزير"
+  },
+  {
+    "front": "das indische Restaurant war definitiv das beste",
+    "back": "كان المطعم الهندي بالتأكيد الأفضل"
+  },
+  {
+    "front": "die Königin",
+    "back": "الملكة"
+  },
+  {
+    "front": "der Politiker; die Politikerin",
+    "back": "السياسي"
+  },
+  {
+    "front": "der Präsident; die Präsidentin",
+    "back": "الرئيس"
+  },
+  {
+    "front": "der Kanzler; die Kanzlerin",
+    "back": "المستشار"
+  },
+  {
+    "front": "der König",
+    "back": "الملك"
+  },
+  {
+    "front": "was war dein schönstes Erlebnis?",
+    "back": "ما هي أفضل تجاربك؟"
+  },
+  {
+    "front": "wir haben das Fallschirmspringen wirklich genossen",
+    "back": "لقد استمتعنا حقًا بالقفز بالمظلات"
+  },
+  {
+    "front": "warum seid ihr nach Europa gegangen?",
+    "back": "لماذا ذهبت لأوروبا؟"
+  },
+  {
+    "front": "komisch",
+    "back": "غريب"
+  },
+  {
+    "front": "das Fallschirmspringen",
+    "back": "رياضة المظلات"
+  },
+  {
+    "front": "der Urlaub",
+    "back": "العطلة"
+  },
+  {
+    "front": "unheimlich",
+    "back": "مخيف"
+  },
+  {
+    "front": "definitiv",
+    "back": "بالتأكيد"
+  },
+  {
+    "front": "wie war euer Urlaub?",
+    "back": "كيف كانت عطلتك؟"
+  },
+  {
+    "front": "genießen",
+    "back": "أن تستمتع"
+  },
+  {
+    "front": "bemerkenswert",
+    "back": "مذهل"
+  },
+  {
+    "front": "berühmt",
+    "back": "شهير؛ مشهور"
+  },
+  {
+    "front": "lustig",
+    "back": "مضحك"
+  },
+  {
+    "front": "der Rotwein",
+    "back": "النبيذ الأحمر"
+  },
+  {
+    "front": "wir hätten gern etwas zu essen bitte",
+    "back": "نريد أن نأكل شيئًا من فضلك"
+  },
+  {
+    "front": "die Küche",
+    "back": "المطبخ"
+  },
+  {
+    "front": "zu Abend essen",
+    "back": "تناول العشاء"
+  },
+  {
+    "front": "ich hätte gern etwas zu frühstücken",
+    "back": "أريد بعض الإفطار من فضلك"
+  },
+  {
+    "front": "annehmen",
+    "back": "أن تقبل؛ أن تفترض"
+  },
+  {
+    "front": "ich habe kein Bargeld",
+    "back": "ليس معي نقود"
+  },
+  {
+    "front": "sie geht in eine Kneipe",
+    "back": "إنها ذاهبة إلى الحانة"
+  },
+  {
+    "front": "kann ich bitte die Rechnung haben?",
+    "back": "هل استطيع الحصول على الفاتورة من فضلك؟"
+  },
+  {
+    "front": "hast du eine Karte?",
+    "back": "هل لديك خريطة؟"
+  },
+  {
+    "front": "das Theater",
+    "back": "المسرح"
+  },
+  {
+    "front": "ich bin ein bisschen durcheinander",
+    "back": "أنا مرتبك قليلاً"
+  },
+  {
+    "front": "der Park ist da drüben",
+    "back": "الحديقة هناك"
+  },
+  {
+    "front": "ich bin Ausländer",
+    "back": "أنا أجنبي"
+  },
+  {
+    "front": "der Affe",
+    "back": "القرد"
+  },
+  {
+    "front": "das Erlebnis",
+    "back": "التجربة (حدث)"
+  },
+  {
+    "front": "wandern",
+    "back": "أن تمشي"
+  },
+  {
+    "front": "die Busfahrt",
+    "back": "رحلة بالحافلة"
+  },
+  {
+    "front": "das Festival",
+    "back": "المهرجان"
+  },
+  {
+    "front": "Antarktis",
+    "back": "أنتاركتيكا"
+  },
+  {
+    "front": "das Hostel",
+    "back": "النزل؛ بيت الشباب"
+  },
+  {
+    "front": "der Reiseführer; die Reiseführerin",
+    "back": "المرشد السياحي"
+  },
+  {
+    "front": "Asien",
+    "back": "آسيا"
+  },
+  {
+    "front": "Australien",
+    "back": "أستراليا"
+  },
+  {
+    "front": "Afrika",
+    "back": "إفريقيا"
+  },
+  {
+    "front": "Nordamerika",
+    "back": "أمريكا الشمالية"
+  },
+  {
+    "front": "Europa",
+    "back": "أوروبا"
+  },
+  {
+    "front": "der Westen",
+    "back": "غرب"
+  },
+  {
+    "front": "Südamerika",
+    "back": "أمريكا الجنوبية"
+  },
+  {
+    "front": "Amerika",
+    "back": "أمريكا"
+  },
+  {
+    "front": "der Osten",
+    "back": "شرق"
+  },
+  {
+    "front": "der Süden",
+    "back": "جنوب"
+  },
+  {
+    "front": "wir spielen mittwochs immer noch miteinander Badminton",
+    "back": "مازلنا نلعب بادمنتون معًا في أيام الأربعاء"
+  },
+  {
+    "front": "meine Großeltern gehen immer noch Ski fahren",
+    "back": "ما زال أجدادي يذهبون للتزلج"
+  },
+  {
+    "front": "der Norden",
+    "back": "شمال"
+  },
+  {
+    "front": "erzähl mir von deiner Familie",
+    "back": "حدثني عن عائلتك"
+  },
+  {
+    "front": "vor fünf Jahren lief ihre Karriere ziemlich gut",
+    "back": "كان لديها مستقبل مهني جيد جدًا منذ خمس سنوات"
+  },
+  {
+    "front": "montags",
+    "back": "في أيام الاثنين"
+  },
+  {
+    "front": "ungefähr",
+    "back": "حوالي؛ تقريبًا"
+  },
+  {
+    "front": "meine Eltern gehen in ungefähr drei Jahren in Rente",
+    "back": "سوف يتقاعد والديّ بعد حوالي ثلاثة سنوات"
+  },
+  {
+    "front": "wir gehen normalerweise im Winter ins Ausland",
+    "back": "عادةً نسافر للخارج في الشتاء"
+  },
+  {
+    "front": "in zwei Stunden",
+    "back": "في ساعتين"
+  },
+  {
+    "front": "oh nein!",
+    "back": "لا!"
+  },
+  {
+    "front": "um zehn vor vier",
+    "back": "في الساعة الرابعة وعشر دقائق"
+  },
+  {
+    "front": "das ist ätzend!",
+    "back": "هذا مقرف!"
+  },
+  {
+    "front": "die Schlange",
+    "back": "الثعبان"
+  },
+  {
+    "front": "der Park",
+    "back": "الحديقة"
+  },
+  {
+    "front": "Gratulation!",
+    "back": "تهانينا!"
+  },
+  {
+    "front": "ups!",
+    "back": "ويحي!"
+  },
+  {
+    "front": "die Kneipe",
+    "back": "الحانة"
+  },
+  {
+    "front": "Jippieh!",
+    "back": "يا للفرحة!"
+  },
+  {
+    "front": "das Problem",
+    "back": "مشكلة"
+  },
+  {
+    "front": "um ein Uhr",
+    "back": "في الساعة الواحدة"
+  },
+  {
+    "front": "in der Tat!",
+    "back": "فعلاً!"
+  },
+  {
+    "front": "um welche Uhrzeit?",
+    "back": "في أي وقت؟"
+  },
+  {
+    "front": "es ist zwanzig nach sieben",
+    "back": "إنها السابعة وعشرون دقيقة"
+  },
+  {
+    "front": "meinen",
+    "back": "أن تعني"
+  },
+  {
+    "front": "kein Problem",
+    "back": "لا مشكلة"
+  },
+  {
+    "front": "immer noch",
+    "back": "ما زال"
+  },
+  {
+    "front": "normalerweise",
+    "back": "عادةً"
+  },
+  {
+    "front": "ziemlich",
+    "back": "جميل؛ جدًا"
+  },
+  {
+    "front": "Ski fahren gehen",
+    "back": "أن تذهب للتزلج"
+  },
+  {
+    "front": "umziehen",
+    "back": "أن تنتقل (من المنزل)"
+  },
+  {
+    "front": "zurückkommen",
+    "back": "أن تعود"
+  },
+  {
+    "front": "ins Ausland gehen",
+    "back": "أن تسافر للخارج"
+  },
+  {
+    "front": "in Rente gehen",
+    "back": "أن تتقاعد"
+  },
+  {
+    "front": "im Ausland",
+    "back": "في الخارج"
+  },
+  {
+    "front": "kündigen",
+    "back": "أن تستقيل"
+  },
+  {
+    "front": "was für Filme sieht dein Freund am liebsten?",
+    "back": "ما نوعية الأفلام التي يفضلها صديقك؟"
+  },
+  {
+    "front": "ich mag Dramen, aber ich habe Komödien lieber",
+    "back": "أنا أحب الدراما، ولكني أفضل الأفلام الكوميدية"
+  },
+  {
+    "front": "die Karriere",
+    "back": "مستقبل مهني"
+  },
+  {
+    "front": "sie hat Thriller lieber",
+    "back": "هي تفضل الأفلام المثيرة"
+  },
+  {
+    "front": "sie spielt total gern Badminton, aber sie segelt noch lieber",
+    "back": "إنها تستمتع بلعب بادمنتون، ولكنها تحب الإبحار أكثر"
+  },
+  {
+    "front": "europäisch",
+    "back": "أوروبي"
+  },
+  {
+    "front": "mag dein Freund Komödien?",
+    "back": "هل يحب صديقك الأفلام الكوميدية؟"
+  },
+  {
+    "front": "asiatisch",
+    "back": "أسيوي"
+  },
+  {
+    "front": "ich spiele total gern Basketball",
+    "back": "أنا استمتع بلعب كرة السلة"
+  },
+  {
+    "front": "indisch",
+    "back": "هندي"
+  },
+  {
+    "front": "ich ... total gern",
+    "back": "أنا حقًا أحب .."
+  },
+  {
+    "front": "die Gartenarbeit",
+    "back": "البستنة"
+  },
+  {
+    "front": "... lieber haben",
+    "back": "أن تفضل .."
+  },
+  {
+    "front": "schätzen",
+    "back": "أن تخمن؛ أن تقدر"
+  },
+  {
+    "front": "sei vorsichtig",
+    "back": "كن حذرًا"
+  },
+  {
+    "front": "der Arzt denkt, dass dein Bein gebrochen ist",
+    "back": "يظن الطبيب أن ساقك مكسورة"
+  },
+  {
+    "front": "geil!",
+    "back": "مقرف!"
+  },
+  {
+    "front": "ätzend sein",
+    "back": "أن يقرف!"
+  },
+  {
+    "front": "mein Arm tut weh",
+    "back": "ذراعي تؤلمني"
+  },
+  {
+    "front": "vorsichtig",
+    "back": "حذر؛ بحذر"
+  },
+  {
+    "front": "ruf einen Krankenwagen",
+    "back": "اطلب سيارة إسعاف"
+  },
+  {
+    "front": "gebrochen",
+    "back": "مكسور (طرف)"
+  },
+  {
+    "front": "Gesundheit!",
+    "back": "يرحمكم الله!"
+  },
+  {
+    "front": "rufen",
+    "back": "أن تنادي (لشيء)؛ أن تصرخ"
+  },
+  {
+    "front": "wo tut es weh?",
+    "back": "أين يؤلمك؟"
+  },
+  {
+    "front": "kaputt",
+    "back": "مكسور؛ تالف"
+  },
+  {
+    "front": "die Rippe",
+    "back": "الضلع"
+  },
+  {
+    "front": "die Polizei",
+    "back": "الشرطة"
+  },
+  {
+    "front": "die Schulter",
+    "back": "الكتف"
+  },
+  {
+    "front": "die Brust",
+    "back": "الصدر؛ الثدي"
+  },
+  {
+    "front": "die Komödie",
+    "back": "الفيلم الكوميدي"
+  },
+  {
+    "front": "singen",
+    "back": "أن تغني"
+  },
+  {
+    "front": "das Drama",
+    "back": "الفيلم الدراما"
+  },
+  {
+    "front": "der Computer",
+    "back": "الحاسب الآلي"
+  },
+  {
+    "front": "der Thriller",
+    "back": "الفيلم المثير"
+  },
+  {
+    "front": "die Dokumentation",
+    "back": "الفيلم الوثائقي"
+  },
+  {
+    "front": "der Krimi",
+    "back": "كتاب الجرائم"
+  },
+  {
+    "front": "angeln",
+    "back": "أن تصطاد"
+  },
+  {
+    "front": "Turnen",
+    "back": "جمباز"
+  },
+  {
+    "front": "Tennis",
+    "back": "تنس"
+  },
+  {
+    "front": "Boxen",
+    "back": "ملاكمة"
+  },
+  {
+    "front": "möchtest du ein neues Hemd?",
+    "back": "هل تريد قميصًا جديدًا؟"
+  },
+  {
+    "front": "ich möchte etwas zum Anziehen kaufen",
+    "back": "أريد أن اشتري بعض الملابس"
+  },
+  {
+    "front": "allergisch",
+    "back": "لديه حساسية"
+  },
+  {
+    "front": "geschlossen",
+    "back": "مغلق"
+  },
+  {
+    "front": "geöffnet",
+    "back": "مفتوح"
+  },
+  {
+    "front": "der Kuchen",
+    "back": "الكعكة"
+  },
+  {
+    "front": "ist die Suppe heiß?",
+    "back": "هل الحساء ساخن؟"
+  },
+  {
+    "front": "was möchtest du kaufen?",
+    "back": "ماذا تريد أن تشتري؟"
+  },
+  {
+    "front": "der Zucker",
+    "back": "السكر"
+  },
+  {
+    "front": "heiß",
+    "back": "ساخن (حرارة)"
+  },
+  {
+    "front": "er ist allergisch gegen Nüsse",
+    "back": "لديه حساسية من المكسرات"
+  },
+  {
+    "front": "das Kaninchen",
+    "back": "الأرنب"
+  },
+  {
+    "front": "ich muss mal",
+    "back": "يجب أن اتبول"
+  },
+  {
+    "front": "süchtig",
+    "back": "مدمن"
+  },
+  {
+    "front": "magst du Süßigkeiten?",
+    "back": "هل تحب الحلوى؟"
+  },
+  {
+    "front": "wir sind süchtig nach Zucker",
+    "back": "نحن ندمن السكر"
+  },
+  {
+    "front": "die Nuss",
+    "back": "المكسرات"
+  },
+  {
+    "front": "scharf",
+    "back": "حار (مذاق)؛ حاد"
+  },
+  {
+    "front": "die Tasche",
+    "back": "الحقيبة؛ الجيب"
+  },
+  {
+    "front": "Süßigkeiten",
+    "back": "الحلوى"
+  },
+  {
+    "front": "Golf",
+    "back": "جولف"
+  },
+  {
+    "front": "Basketball",
+    "back": "كرة سلة"
+  },
+  {
+    "front": "Eishockey",
+    "back": "هوكي جليد"
+  },
+  {
+    "front": "Badminton",
+    "back": "بادمنتون"
+  },
+  {
+    "front": "sei ruhig!",
+    "back": "اصمت"
+  },
+  {
+    "front": "Fußball",
+    "back": "كرة قدم أمريكية"
+  },
+  {
+    "front": "sich beruhigen",
+    "back": "أن تهدأ"
+  },
+  {
+    "front": "beruhige dich",
+    "back": "اهدأ"
+  },
+  {
+    "front": "sei nicht so ein Idiot!",
+    "back": "لا تكن أحمقًا!"
+  },
+  {
+    "front": "der Idiot; die Idiotin",
+    "back": "الأحمق"
+  },
+  {
+    "front": "wir freuen uns darauf dich zu treffen",
+    "back": "نتطلع لمقابلتك"
+  },
+  {
+    "front": "sich auf ... freuen",
+    "back": "أن تتطلع إلى .."
+  },
+  {
+    "front": "verlieren",
+    "back": "أن تخسر"
+  },
+  {
+    "front": "woran denkst du?",
+    "back": "ماذا يدور في ذهنك؟"
+  },
+  {
+    "front": "wir freuen uns darauf dich zu sehen",
+    "back": "نتطلع لرؤيتك"
+  },
+  {
+    "front": "woran",
+    "back": "مما؛ عما"
+  },
+  {
+    "front": "das machte keinen Sinn",
+    "back": "هذا لم يكن منطقيًّا"
+  },
+  {
+    "front": "der Sinn",
+    "back": "الإحساس؛ الحاسة"
+  },
+  {
+    "front": "Sinn machen",
+    "back": "أن يكون منطقي"
+  },
+  {
+    "front": "macht das Sinn?",
+    "back": "هل هذا منطقي؟"
+  },
+  {
+    "front": "sollten wir ihnen von dem Streit erzählen?",
+    "back": "هل ينبغي أن نخبره بالجدل؟"
+  },
+  {
+    "front": "wozu?",
+    "back": "ما الفائدة؟"
+  },
+  {
+    "front": "wie ist der Plan?",
+    "back": "ما الخطة؟"
+  },
+  {
+    "front": "mein Vater hat keine Ahnung von Technik",
+    "back": "أبي لا يعرف شيء عن التقنية"
+  },
+  {
+    "front": "Verbrechen und Strafe sind immer interessante Themen",
+    "back": "الجريمة والعقاب من الموضوعات المثيرة للاهتمام دائمًا"
+  },
+  {
+    "front": "es ist ihm peinlich über seine Beziehungen zu reden",
+    "back": "الحديث عن العلاقات يحرجه"
+  },
+  {
+    "front": "die Technik",
+    "back": "التقنية؛ التكنولوجيا"
+  },
+  {
+    "front": "interessant",
+    "back": "مثير للاهتمام"
+  },
+  {
+    "front": "peinlich",
+    "back": "محرج"
+  },
+  {
+    "front": "neugierig",
+    "back": "فضولي"
+  },
+  {
+    "front": "keine Ahnung haben",
+    "back": "أن لا يكون لديك أي فكرة"
+  },
+  {
+    "front": "die Strafe",
+    "back": "العقاب؛ العقوبة"
+  },
+  {
+    "front": "... wütend machen",
+    "back": "أن تجعل .. غاضب"
+  },
+  {
+    "front": "die Kultur",
+    "back": "الثقافة"
+  },
+  {
+    "front": "das Verbrechen",
+    "back": "الجريمة"
+  },
+  {
+    "front": "der Streit",
+    "back": "الجدال"
+  },
+  {
+    "front": "ich möchte nicht über mein Liebesleben reden",
+    "back": "لا أريد الحديث عن حياتي العاطفية"
+  },
+  {
+    "front": "Franzosen reden gern über Essen",
+    "back": "الفرنسيون يحبون الحديث عن الطعام"
+  },
+  {
+    "front": "erzähl mir von deinem Liebesleben",
+    "back": "حدثني عن علاقتك"
+  },
+  {
+    "front": "möchtest du über deine Gesundheit reden?",
+    "back": "هل تريد الحديث عن صحتك؟"
+  },
+  {
+    "front": "die Wissenschaft",
+    "back": "العلم"
+  },
+  {
+    "front": "reden",
+    "back": "أن تتحدث؛ أن تتكلم"
+  },
+  {
+    "front": "französisch",
+    "back": "فرنسي؛ لغة فرنسية"
+  },
+  {
+    "front": "von ... erzählen",
+    "back": "أن تحكي عن .."
+  },
+  {
+    "front": "das Interesse",
+    "back": "الاهتمام"
+  },
+  {
+    "front": "über ... reden",
+    "back": "أن تتحدث عن .."
+  },
+  {
+    "front": "das Liebesleben",
+    "back": "الحياة العاطفية"
+  },
+  {
+    "front": "die Gesundheit",
+    "back": "الصحة"
+  },
+  {
+    "front": "die Liebe",
+    "back": "الحب"
+  },
+  {
+    "front": "die Technologie",
+    "back": "التقنية؛ التكنولوجيا"
+  },
+  {
+    "front": "die Beziehung",
+    "back": "العلاقة"
+  },
+  {
+    "front": "das Wetter",
+    "back": "الجو؛ الطقس"
+  },
+  {
+    "front": "das Gespräch",
+    "back": "المحادثة"
+  },
+  {
+    "front": "die Politik",
+    "back": "السياسة"
+  },
+  {
+    "front": "ich konnte nichts mehr essen",
+    "back": "لم استطع الاستمرار في الأكل"
+  },
+  {
+    "front": "sie konnte ihn nicht verstehen",
+    "back": "لم تستطع فهمه"
+  },
+  {
+    "front": "sie wollten uns hier abholen",
+    "back": "لقد أرادوا أن يمروا علينا هنا"
+  },
+  {
+    "front": "ich wollte nicht mitgehen, aber ich musste",
+    "back": "لم أكن أريد الحضور، ولكني كنت مضطر"
+  },
+  {
+    "front": "abholen",
+    "back": "أن تمر (على شخص)"
+  },
+  {
+    "front": "wir mussten ihr alles erzählen",
+    "back": "كان يجب أن نقول لها كل شيء"
+  },
+  {
+    "front": "ich musste sie anrufen",
+    "back": "كان يجب أن أطلبها"
+  },
+  {
+    "front": "ich habe mir eine Pizza bestellt",
+    "back": "لقد طلبت بيتزا"
+  },
+  {
+    "front": "es musste sein",
+    "back": "كان يجب ذلك"
+  }
+
+]
